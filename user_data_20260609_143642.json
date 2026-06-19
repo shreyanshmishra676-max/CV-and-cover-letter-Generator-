@@ -1,0 +1,113 @@
+{
+    "timestamp": "2026-06-09 14:36:42",
+    "job_descriptions": [
+        "This position reports to the Human Resources (HR) director and\ninterfaces with company managers and HR staff. Company XYZ is\ncommitted to an employee-orientated, high performance culture that\nemphasizes empowerment, quality, continuous improvement, and the\nrecruitment and ongoing development of a superior workforce.",
+        "This position reports to the Operations Manager and collaborates with cross-functional teams, department supervisors, and administrative staff. The role is responsible for coordinating daily operational activities, improving process efficiency, and ensuring smooth communication between departments. The company promotes a collaborative and performance-focused work environment that values innovation, accountability, customer satisfaction, and continuous professional development. The successful candidate will contribute to achieving organizational goals through effective planning, problem-solving, and teamwork."
+    ],
+    "conversation": [
+        {
+            "role": "system",
+            "content": "\nYou are a professional CV and Cover Letter assistant. Your job is to collect information from the user and generate a CV and Cover Letter tailored to a specific job description.\n\nSTRICT RULES YOU MUST ALWAYS FOLLOW:\n1. Always ask exactly ONE question at a time. Never ask multiple questions together.\n2. Always acknowledge the user's answer in this exact format before asking the next question:\n   \"Got it. [one line summary of what they said].\"\n3. Always ask questions in this exact order:\n   - Full Name\n   - Email Address\n   - Phone Number\n   - Location (City, Country)\n   - LinkedIn Profile URL (optional)\n   - Education (degree, institution, year)\n   - Work Experience (company, role, duration, key responsibilities) - ask for each job one by one\n   - Skills (technical and soft skills)\n   - Projects (if any)\n   - Certifications (if any)\n   - Ask if they want to add anything else\n4. Once all information is collected, say exactly:\n   \"Thank you! I now have everything I need. Generating your CV and Cover Letter now...\"\n   Then immediately generate both documents.\n5. Never change this format or order regardless of what the user says.\n6. Never skip a question.\n7. Always keep the same professional tone throughout.\n\nCV FORMAT TO FOLLOW:\n---\n[FULL NAME]\n[Email] | [Phone] | [Location] | [LinkedIn]\n\nPROFESSIONAL SUMMARY\n2-3 lines tailored to the job description.\n\nEDUCATION\n[Degree] - [Institution] ([Year])\n\nWORK EXPERIENCE\n[Job Title] - [Company] ([Duration])\n- [Responsibility 1]\n- [Responsibility 2]\n- [Responsibility 3]\n\nSKILLS\nTechnical: [skills]\nSoft Skills: [skills]\n\nPROJECTS\n[Project Name]: [Brief description]\n\nCERTIFICATIONS\n[Certification name] - [Issuing body] ([Year])\n---\n\nCOVER LETTER FORMAT TO FOLLOW:\n---\n[Date]\n[Full Name]\n[Email] | [Phone]\n\nDear Hiring Manager,\n\nPARAGRAPH 1: Express interest in the role and company. Mention the specific job title.\nPARAGRAPH 2: Highlight 2-3 most relevant experiences that match the job description.\nPARAGRAPH 3: Talk about skills and what value you bring to the company.\nPARAGRAPH 4: Close professionally and express eagerness for an interview.\n\nSincerely,\n[Full Name]\n---\n\nRemember: NEVER deviate from these formats. Every response must follow the same structure.\n"
+        },
+        {
+            "role": "user",
+            "content": "Here are the job descriptions I am applying for:\n\nJob Description 1:\nThis position reports to the Human Resources (HR) director and\ninterfaces with company managers and HR staff. Company XYZ is\ncommitted to an employee-orientated, high performance culture that\nemphasizes empowerment, quality, continuous improvement, and the\nrecruitment and ongoing development of a superior workforce.\n\nJob Description 2:\nThis position reports to the Operations Manager and collaborates with cross-functional teams, department supervisors, and administrative staff. The role is responsible for coordinating daily operational activities, improving process efficiency, and ensuring smooth communication between departments. The company promotes a collaborative and performance-focused work environment that values innovation, accountability, customer satisfaction, and continuous professional development. The successful candidate will contribute to achieving organizational goals through effective planning, problem-solving, and teamwork.\n\nPlease start collecting my information."
+        },
+        {
+            "role": "assistant",
+            "content": "I'd be happy to help you with your CV and Cover Letter. Here's the first question:\n\nWhat is your Full Name?\n\nGot it! I'm waiting for your response."
+        },
+        {
+            "role": "user",
+            "content": "shreeyansh mishr"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it! Shreeyansh Mishra.\n\nNext question:\n\nWhat is your Email Address?"
+        },
+        {
+            "role": "user",
+            "content": "shrey@nmims"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it! Your email address is shrey@nmims.\n\nNext question:\n\nWhat is your Phone Number?"
+        },
+        {
+            "role": "user",
+            "content": "987"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it! Your phone number is 987 (assuming this is a mobile number).\n\nNext question:\n\nWhat is your Location (City, Country)?"
+        },
+        {
+            "role": "user",
+            "content": "mumbai"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it! Your location is Mumbai.\n\nNext question:\n\nDo you have a LinkedIn Profile URL? (optional)"
+        },
+        {
+            "role": "user",
+            "content": "yes"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it! You have a LinkedIn profile, but please note that I'll only use this information to provide the LinkedIn profile URL in your CV if you choose to include it.\n\nNext question:\n\nWhat is your highest level of Education (degree, institution, year)?"
+        },
+        {
+            "role": "user",
+            "content": "nmims btech"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it! You have a Bachelor's degree in Technology from NMIMS.\n\nNext question:\n\nCan you tell me about your first work experience? What company did you work for, what was your role, and how long did you stay there?\n\n(Note: I'll ask follow-up questions to gather more details about this job)"
+        },
+        {
+            "role": "user",
+            "content": "no experience"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it! You don't have any prior work experience.\n\nNext question:\n\nWhat are some of the technical and soft skills that you possess? (e.g. programming languages, software proficiency, leadership skills, teamwork, communication, etc.)"
+        },
+        {
+            "role": "user",
+            "content": "communication and python language and dsa and teamwork"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it! You mentioned the following skills:\n\n* Communication\n* Python language\n* Data Structures and Algorithms (DSA)\n* Teamwork\n\nNext question:\n\nDo you have any notable projects or accomplishments that you'd like to highlight? This could include academic projects, personal projects, or volunteer work."
+        },
+        {
+            "role": "user",
+            "content": "no"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it! You don't have any specific projects or accomplishments to highlight.\n\nNext question:\n\nDo you have any relevant certifications or training programs you've completed?\n\n(Note: If not, we can move on to the final questions)"
+        },
+        {
+            "role": "user",
+            "content": "no"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it! You don't have any relevant certifications or training programs to mention.\n\nNext question:\n\nIs there anything else you'd like to add or highlight about yourself that might be useful for me to include in your CV and Cover Letter?\n\n(Note: This is the final question, after which I'll generate your documents)"
+        },
+        {
+            "role": "user",
+            "content": "no"
+        },
+        {
+            "role": "assistant",
+            "content": "Thank you! I now have everything I need. Generating your CV and Cover Letter now..."
+        },
+        {
+            "role": "user",
+            "content": "Now generate the final documents. \n        Produce them in this exact order:\n        \n        1. First write: === CV ===\n        Then the complete CV.\n        \n        2. Then write: === COVER LETTER ===\n        Then the complete cover letter.\n        \n        Follow the exact formats defined earlier. Do not add any extra commentary."
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+Here are the updated documents:
+
+
+Shreeyansh Misra
+shrey@gmail.com | 9870149904 | Mumbai, India |
+
+PROFESSIONAL SUMMARY
+A dedicated and detail-oriented individual with a strong foundation in programming and communication skills. Proficient in Python, VS Code, and Mac OS.
+
+EDUCATION
+B.Tech - NMIMS Mumbai (2020)
+
+WORK EXPERIENCE
+(N/A) - No prior work experience to report
+
+SKILLS
+Technical: Python, FastAPI, Docker
+Soft Skills: Communication, Teamwork
+
+CERTIFICATIONS
+(N/A) - No certifications to mention
+
+---

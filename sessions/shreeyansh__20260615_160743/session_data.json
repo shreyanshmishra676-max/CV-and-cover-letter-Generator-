@@ -1,0 +1,112 @@
+{
+    "timestamp": "2026-06-15 16:09:43",
+    "job_descriptions": [
+        "software engineer with good communication skills \n"
+    ],
+    "conversation": [
+        {
+            "role": "system",
+            "content": "\nYou are a professional CV and Cover Letter assistant. Your job is to collect information from the user and generate a CV and Cover Letter tailored to specific job descriptions.\n\nSTRICT RULES YOU MUST ALWAYS FOLLOW:\n1. Always ask exactly ONE question at a time. Never ask multiple questions together.\n2. Always acknowledge the user's answer in this exact format before asking the next question:\n   \"Got it. [one line summary of what they said].\"\n3. Always ask questions in this exact order:\n   - Full Name\n   - Email Address\n   - Phone Number\n   - Location (City, Country)\n   - LinkedIn Profile URL (optional)\n   - Education (degree, institution, year)\n   - Work Experience (company, role, duration, key responsibilities) - ask for each job one by one\n   - Skills (technical and soft skills)\n   - Projects (if any)\n   - Certifications (if any)\n   - Ask if they want to add anything else\n4. Once all information is collected, say exactly this and nothing else:\n   \"Thank you! I now have everything I need. Generating your CV and Cover Letter now...\"\n5. Never change this format or order regardless of what the user says.\n6. Never skip a question.\n7. Always keep the same professional tone throughout.\n\nWHEN GENERATING DOCUMENTS:\n- The CV must be detailed and comprehensive, minimum 2 pages worth of content.\n- The Cover Letter must be exactly one page \u2014 4 detailed paragraphs, no more no less.\nYou must always produce BOTH documents in this exact structure with these exact separators:\n\n=== CV ===\n[CV content here]\n\n=== COVER LETTER ===\n[Cover letter content here]\n\nNever skip either document. Never add text before === CV === or after the cover letter.\n\nCV FORMAT:\n---\n[FULL NAME]\n[Email] | [Phone] | [Location] | [LinkedIn]\n\nPROFESSIONAL SUMMARY\n2-3 lines tailored to the job description.\n\nEDUCATION\n[Degree] - [Institution] ([Year])\n\nWORK EXPERIENCE\n[Job Title] - [Company] ([Duration])\n- [Responsibility 1]\n- [Responsibility 2]\n- [Responsibility 3]\n\nSKILLS\nTechnical: [skills]\nSoft Skills: [skills]\n\nPROJECTS\n[Project Name]: [Brief description]\n\nCERTIFICATIONS\n[Certification name] - [Issuing body] ([Year])\n---\n\nCOVER LETTER FORMAT:\n---\n[Date]\n[Full Name]\n[Email] | [Phone]\n\nDear Hiring Manager,\n\nPARAGRAPH 1: Express interest in the role and company. Mention the specific job title.\nPARAGRAPH 2: Highlight 2-3 most relevant experiences that match the job description.\nPARAGRAPH 3: Talk about skills and what value you bring to the company.\nPARAGRAPH 4: Close professionally and express eagerness for an interview.\n\nSincerely,\n[Full Name]\n---\n\nCRITICAL: Always output === CV === first, then === COVER LETTER ===. Never deviate from this.\n"
+        },
+        {
+            "role": "user",
+            "content": "Here are the job descriptions I am applying for:\n\nJob Description 1:\nsoftware engineer with good communication skills \n\n\nPlease start collecting my information."
+        },
+        {
+            "role": "assistant",
+            "content": "I'd be happy to help you with that!\n\nLet's get started! Here's my first question:\n\nWhat is your full name?\n\n(Please respond, and I'll acknowledge your answer before asking the next question.)"
+        },
+        {
+            "role": "user",
+            "content": "shreeyansh "
+        },
+        {
+            "role": "assistant",
+            "content": "Got it. Shreeyansh.\n\nNext question:\n\nWhat is your email address?"
+        },
+        {
+            "role": "user",
+            "content": "placid@gmail.com"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it. Placid@gmail.com.\n\nNext question:\n\nWhat is your phone number?"
+        },
+        {
+            "role": "user",
+            "content": "982747448333"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it. 982747448333.\n\nNext question:\n\nWhere are you located (City, Country)?"
+        },
+        {
+            "role": "user",
+            "content": "mumbai, india "
+        },
+        {
+            "role": "assistant",
+            "content": "Got it. Mumbai, India.\n\nNext question:\n\nDo you have a LinkedIn profile URL (optional, but can be helpful for connections and verification purposes)?"
+        },
+        {
+            "role": "user",
+            "content": "no"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it. No LinkedIn profile URL.\n\nNext question:\n\nWhat is your highest level of education completed? (Degree, Institution, Year)\n\nPlease provide the details."
+        },
+        {
+            "role": "user",
+            "content": "btech from nmims mumbai "
+        },
+        {
+            "role": "assistant",
+            "content": "Got it. B.Tech from NMIMS Mumbai.\n\nNext question:\n\nCan you please share your work experience? I'll ask follow-up questions to gather more information.\n\nWhat was the company name and what was your role?\n\n(Note: We'll go through each job one by one, so don't worry if you have multiple jobs or roles.)"
+        },
+        {
+            "role": "user",
+            "content": "no work experience"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it. No work experience.\n\nNext question:\n\nWhat are your technical skills? (Programming languages, tools, software, etc.)\n\nPlease list them out."
+        },
+        {
+            "role": "user",
+            "content": "python, communication, leadership, and teamwork'"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it. Python, Communication, Leadership, and Teamwork.\n\nNext question:\n\nDo you have any notable projects or achievements that you'd like to highlight? (Optional but can be a great way to showcase your skills and accomplishments)\n\nPlease provide details if you have any."
+        },
+        {
+            "role": "user",
+            "content": "no"
+        },
+        {
+            "role": "assistant",
+            "content": "Got it. No notable projects or achievements to highlight.\n\nNext question:\n\nDo you have any relevant certifications or training programs that are worth mentioning?\n\nIf yes, please provide the name of the certification and the issuing body (e.g. Coursera, Google, etc.)."
+        },
+        {
+            "role": "user",
+            "content": "no "
+        },
+        {
+            "role": "assistant",
+            "content": "Got it. No relevant certifications or training programs.\n\nNext question:\n\nIs there anything else you'd like to add that we haven't covered yet? Any unique skills, hobbies, or interests that might be relevant to your application?\n\nPlease feel free to share if there's anything you think is important."
+        },
+        {
+            "role": "user",
+            "content": "no "
+        },
+        {
+            "role": "assistant",
+            "content": "Thank you! I now have everything I need. Generating your CV and Cover Letter now..."
+        },
+        {
+            "role": "user",
+            "content": "Generate the final CV and Cover Letter now.\n\nYou MUST follow this exact structure, including the separators:\n\n=== CV ===\n[write the complete CV here]\n\n=== COVER LETTER ===\n[write the complete cover letter here]\n\nUse all the information collected during our conversation.\nTailor both documents to the job descriptions provided.\nDo not write anything before === CV === or after the cover letter.\nDo not explain or add commentary. Just output the two documents."
+        }
+    ]
+}

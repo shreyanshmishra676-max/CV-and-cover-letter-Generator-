@@ -1,0 +1,23 @@
+=== CV ===
+
+Shreeyansh Mishra
+shrey@nmims | 987 | Mumbai | https://www.linkedin.com/in/shreeyanshmishra (optional)
+
+PROFESSIONAL SUMMARY
+Highly motivated individual with a strong foundation in technology, excellent communication skills, and a passion for teamwork. Proficient in Python language and Data Structures and Algorithms.
+
+EDUCATION
+B.Tech - NMIMS
+
+WORK EXPERIENCE
+(No experience listed)
+
+SKILLS
+Technical: Python
+Soft Skills: Communication, Teamwork
+
+PROJECTS
+(None listed)
+
+CERTIFICATIONS
+(None listed)
